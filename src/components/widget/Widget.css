@@ -1,24 +1,58 @@
-
-
-.widget-button{
-    background-color: #1e293b;
-    border: 1px solid #334155;
-    color: #f8fafc;
-    padding: 0.5rem 1rem;
-    border-radius: 8px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 1.1rem;
-    transition: all 0.2s ease;
-
+.widget-container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  gap: 0.4rem;
 }
-.badge{
-    background-color: #38bdf8;
-    color: #0f172a;
-    font-size: 0.85rem;
-    font-weight: 800;
-    padding: 0.15rem 0.5rem;
-    border-radius: 999px;
+
+.widget-icon-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+}
+
+.widget-icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: -2px;
+  right: -4px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-size: 0.75rem;
+  font-weight: 800;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  border: 2px solid #0f172a; 
+}
+
+
+.widget-button {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  padding: 0.3rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.widget-button:hover {
+  border-color: #38bdf8;
+  color: #38bdf8;
 }
