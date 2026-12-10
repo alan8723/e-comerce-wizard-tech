@@ -18,7 +18,7 @@ Sigue estos pasos para clonar y correr el proyecto en tu computadora:
 1. **Clonar el repositorio:**
 
    ```bash
-   git clone (https://github.com/alan8723/e-comerc-Wizard-tech.git)
+   git clone (https://github.com/alan8723/e-comerce-wizard-tech.git)
    ```
 
 2. **Instalar dependencias:**
@@ -36,7 +36,7 @@ Sigue estos pasos para clonar y correr el proyecto en tu computadora:
 ## Estructura del Proyecto
 
 ```
-e-comerc-Wizard-tech/
+e-comerce-wizard-tech/
 ├── public/              # Archivos estáticos (imágenes, favicon, etc.)
 ├── src/
 │   ├── components/      # Componentes reutilizables de React
