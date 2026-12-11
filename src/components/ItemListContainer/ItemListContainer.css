@@ -1,18 +1,6 @@
-.catalog-section {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 2.5rem 1.5rem;
-}
-
 .catalog-title {
   text-align: center;
   color: #0f172a;
   font-size: 2rem;
   margin-bottom: 2.5rem;
-}
-
-.products-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 2rem;
 }
