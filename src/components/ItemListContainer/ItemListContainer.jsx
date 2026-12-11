@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useEffect } from 'react';
-import ProductCard from '../ProductCard/ProductCard';
+import ItemList from '../ItemList/ItemList';
 import './ItemListContainer.css';
 
 
@@ -68,22 +68,10 @@ const ItemListContainer = ({ greeting }) => {
   }
 
   return (
-    <section className="catalog-section">
+    <>
       <h2 className="catalog-title">{greeting}</h2>
-
-      <div className="products-grid">
-        {items.map((prod) => (
-          <ProductCard
-            key={prod.id}
-            categoria={prod.categoria}
-            titulo={prod.titulo}
-            descripcion={prod.descripcion}
-            precio={prod.precio}
-            imagen={prod.imagen}
-          />
-        ))}
-      </div>
-    </section>
+      <ItemList product={items} />
+    </>
   );
 };
 
