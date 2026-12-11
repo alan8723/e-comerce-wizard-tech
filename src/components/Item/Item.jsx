@@ -1,7 +1,7 @@
-import './ProductCard.css';
+import './Item.css';
 import { useState } from 'react';
 
-const ProductCard = ({ categoria, titulo, descripcion, precio, imagen, stock =5}) => {
+const Item = ({ categoria, titulo, descripcion, precio, imagen, stock =5}) => {
   const [favorito, setFavorito] = useState(false);
   const [cantidadDisponible, setCantidad] = useState(stock);
 
@@ -58,4 +58,4 @@ const ProductCard = ({ categoria, titulo, descripcion, precio, imagen, stock =5}
     </article>
   );
 };
-export default ProductCard;
+export default Item;

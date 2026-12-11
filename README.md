@@ -3,7 +3,7 @@
 Tienda en linea para Wizard Tech 
 
 ## Descripción del Proyecto
-Aplicación web de comercio electrónico desarrollada como proyecto práctico de **React**. Permite a los usuarios explorar un catálogo de productos, filtrar por categorías, visualizar el detalle de cada artículo y gestionar un carrito de compras de forma dinámica.
+Aplicación web de comercio electrónico desarrollada como proyecto práctico de **React**. Permite a los usuarios explorar un catálogo de productos, usamos "mock" para simular una API, ademas .map como metodo para mostrar la lista de productos de forma dinamica
 
 ## Tecnologías Utilizadas
 * **React** – Librería principal para la construcción de la interfaz de usuario basada en componentes.
@@ -42,6 +42,7 @@ e-comerce-wizard-tech/
 │   ├── components/      # Componentes reutilizables de React
 │   ├── App.jsx          # Componente principal de la aplicación
 │   └── main.jsx         # Punto de entrada de la aplicación
+│   └── mock/            #Simulamos una API
 ├── index.html           # Plantilla HTML principal
 ├── package.json         # Dependencias y scripts del proyecto
 ├── vite.config.js       # Configuración de Vite

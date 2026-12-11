@@ -1,15 +1,15 @@
 import './Itemlist.css'
-import ProductCard from '../ProductCard/ProductCard'
+import Item from '../Item/Item'
 
-const ItemList = ({ product }) => {
+const ItemList = ({ items }) => {
 
     return (
         <section className="catalog-section">
 
 
             <div className="products-grid">
-                {product.map((item) => (
-                    <ProductCard
+                {items.map((item) => (
+                    <Item
                         key={item.id}
                         categoria={item.categoria}
                         titulo={item.titulo}
