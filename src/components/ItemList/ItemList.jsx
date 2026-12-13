@@ -11,11 +11,12 @@ const ItemList = ({ items }) => {
                 {items.map((item) => (
                     <Item
                         key={item.id}
-                        categoria={item.categoria}
-                        titulo={item.titulo}
-                        descripcion={item.descripcion}
-                        precio={item.precio}
-                        imagen={item.imagen}
+                        categoria={item.category}
+                        titulo={item.title}
+                        descripcion={item.description}
+                        precio={item.price}
+                        imagen={item.image}
+                        stock={item.stock ? item.stock : 4}
                     />
                 ))}
             </div>
