@@ -42,7 +42,8 @@ e-comerce-wizard-tech/
 │   ├── components/      # Componentes reutilizables de React
 │   ├── App.jsx          # Componente principal de la aplicación
 │   └── main.jsx         # Punto de entrada de la aplicación
-│   └── mock/            #Simulamos una API
+│   └── mock/            # Simulamos una API
+|   |__ Hocks/           # Custom hoocks reutilizables
 ├── index.html           # Plantilla HTML principal
 ├── package.json         # Dependencias y scripts del proyecto
 ├── vite.config.js       # Configuración de Vite

@@ -1,5 +1,5 @@
 import './Navbar.css';
-import CartWidget from '../CartWidget/CartWidget';
+import CartWidget from '../Cartwidget/CartWidget';
 
 function Navbar() {
 

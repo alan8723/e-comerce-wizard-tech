@@ -1,38 +1,9 @@
-import { useState } from 'react';
-import { useEffect } from 'react';
-import { getProducts } from '../../mock/Mock';
 import ItemList from '../ItemList/ItemList';
 import './ItemListContainer.css';
-
+import useProducts from '../../Hoocks/useProduct';
 
 const ItemListContainer = ({ greeting }) => {
-
-  const [loading, setLoading] = useState(true);
-  const [items, setItems] = useState([]);
-  const [error, setError] = useState(null);
-
-
-  useEffect(() => {
-    const featchProduct = async () => {
-      try {
-        const response = await fetch('https://fakestoreapi.com/products');
-
-        if (!response.ok) {
-          throw new Error('Error: no pudimos obtener los productos.');
-        }
-        const data = await response.json()
-        setItems(data);
-
-      } catch (err) {
-        setError(err.message);
-      }
-      finally {
-        setLoading(false)
-      }
-    }
-    featchProduct();
-
-  }, []); //use como array de dependencias un array vacio para que se ejecute solo una vez de lo contrario se ejecutaria siempre
+  const { loading, products, error } = useProducts('https://fakestoreapi.com/products');
 
   if (loading) {
     return (<h4>Cargando Productos...</h4>)
@@ -45,7 +16,7 @@ const ItemListContainer = ({ greeting }) => {
     <section className="catalog-section">
       <h2 className="catalog-title">{greeting}</h2>
 
-      <ItemList items={items} />
+      <ItemList items={products} />
     </section>
   );
 };
